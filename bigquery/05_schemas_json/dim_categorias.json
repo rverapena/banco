@@ -1,0 +1,62 @@
+[
+  {
+    "name": "id_categoria",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "ID de la categoría"
+  },
+  {
+    "name": "nombre_categoria",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Nombre de la categoría principal"
+  },
+  {
+    "name": "tipo_flujo",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "ingreso, egreso o ambos"
+  },
+  {
+    "name": "icono",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Icono Lucide"
+  },
+  {
+    "name": "color_hex",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Color"
+  },
+  {
+    "name": "es_favorita",
+    "type": "BOOL",
+    "mode": "REQUIRED",
+    "description": "Indicador de favorita"
+  },
+  {
+    "name": "subcategorias",
+    "type": "STRING",
+    "mode": "REPEATED",
+    "description": "Lista de subcategorías asignadas"
+  },
+  {
+    "name": "subcategorias_favoritas",
+    "type": "STRING",
+    "mode": "REPEATED",
+    "description": "Lista de subcategorías favoritas"
+  },
+  {
+    "name": "fecha_creacion",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Timestamp de creación"
+  },
+  {
+    "name": "fecha_actualizacion",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Timestamp de actualización"
+  }
+]

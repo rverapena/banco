@@ -1,0 +1,86 @@
+[
+  {
+    "name": "id_tarjeta",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "ID de la tarjeta de crédito"
+  },
+  {
+    "name": "nombre_banco",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Banco emisor"
+  },
+  {
+    "name": "nombre_tarjeta",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Nombre comercial"
+  },
+  {
+    "name": "tipo_franquicia",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "visa, mastercard, amex, otra"
+  },
+  {
+    "name": "ultimos_cuatro_digitos",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Últimos 4 dígitos del plástico"
+  },
+  {
+    "name": "cupo_total",
+    "type": "NUMERIC",
+    "mode": "REQUIRED",
+    "description": "Límite total de crédito"
+  },
+  {
+    "name": "dia_corte",
+    "type": "INT64",
+    "mode": "REQUIRED",
+    "description": "Día del mes para corte de facturación"
+  },
+  {
+    "name": "dia_pago",
+    "type": "INT64",
+    "mode": "REQUIRED",
+    "description": "Día límite de pago"
+  },
+  {
+    "name": "color_hex",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Color de tarjeta"
+  },
+  {
+    "name": "moneda",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "CLP, USD, etc."
+  },
+  {
+    "name": "es_favorita",
+    "type": "BOOL",
+    "mode": "REQUIRED",
+    "description": "Indicador de favorito"
+  },
+  {
+    "name": "esta_activa",
+    "type": "BOOL",
+    "mode": "REQUIRED",
+    "description": "Vigencia lógica"
+  },
+  {
+    "name": "fecha_creacion",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Fecha de alta"
+  },
+  {
+    "name": "fecha_actualizacion",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Fecha de modificación"
+  }
+]

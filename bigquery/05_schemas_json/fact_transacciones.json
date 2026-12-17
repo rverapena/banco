@@ -1,0 +1,122 @@
+[
+  {
+    "name": "id_transaccion",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Identificador único UUID de la transacción"
+  },
+  {
+    "name": "tipo_movimiento",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "ingreso, egreso, transferencia, credito_compra, credito_pago"
+  },
+  {
+    "name": "id_cuenta_origen",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "FK dim_bancos_cuentas de la cuenta origen"
+  },
+  {
+    "name": "id_cuenta_destino",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "FK dim_bancos_cuentas para transferencias"
+  },
+  {
+    "name": "id_tarjeta_credito",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "FK dim_tarjetas_credito"
+  },
+  {
+    "name": "monto",
+    "type": "NUMERIC",
+    "mode": "REQUIRED",
+    "description": "Monto de la transacción"
+  },
+  {
+    "name": "id_imputacion",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "FK dim_tipos_imputacion"
+  },
+  {
+    "name": "nombre_categoria",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Categoría principal"
+  },
+  {
+    "name": "nombre_subcategoria",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Subcategoría específica"
+  },
+  {
+    "name": "fecha_registro",
+    "type": "DATE",
+    "mode": "REQUIRED",
+    "description": "Fecha real de la compra o registro (YYYY-MM-DD)"
+  },
+  {
+    "name": "hora_registro",
+    "type": "TIME",
+    "mode": "NULLABLE",
+    "description": "Hora de la operación (HH:MM:SS)"
+  },
+  {
+    "name": "fecha_contable",
+    "type": "DATE",
+    "mode": "REQUIRED",
+    "description": "Fecha liquidada en cartola bancaria (YYYY-MM-DD)"
+  },
+  {
+    "name": "detalle",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Descripción o glosa libre"
+  },
+  {
+    "name": "comprobante_url",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "URI del comprobante adjunto"
+  },
+  {
+    "name": "comprobante_nombre",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Nombre original del comprobante"
+  },
+  {
+    "name": "estado",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "vigente o borrador"
+  },
+  {
+    "name": "cuota_actual",
+    "type": "INT64",
+    "mode": "NULLABLE",
+    "description": "Número de cuota actual"
+  },
+  {
+    "name": "cuotas_totales",
+    "type": "INT64",
+    "mode": "NULLABLE",
+    "description": "Total de cuotas pactadas"
+  },
+  {
+    "name": "fecha_creacion_registro",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Timestamp de creación en el sistema"
+  },
+  {
+    "name": "fecha_actualizacion_registro",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Timestamp de última modificación"
+  }
+]

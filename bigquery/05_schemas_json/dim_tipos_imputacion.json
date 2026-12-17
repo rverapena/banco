@@ -1,0 +1,50 @@
+[
+  {
+    "name": "id_imputacion",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "ID del medio de imputación"
+  },
+  {
+    "name": "nombre_imputacion",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Nombre legible"
+  },
+  {
+    "name": "tipo_flujo",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "ingreso, egreso o ambos"
+  },
+  {
+    "name": "icono",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Icono"
+  },
+  {
+    "name": "descripcion",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Descripción del mecanismo"
+  },
+  {
+    "name": "es_favorita",
+    "type": "BOOL",
+    "mode": "REQUIRED",
+    "description": "Indicador de favorita"
+  },
+  {
+    "name": "fecha_creacion",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Fecha de creación"
+  },
+  {
+    "name": "fecha_actualizacion",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Fecha de actualización"
+  }
+]

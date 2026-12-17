@@ -1,0 +1,92 @@
+[
+  {
+    "name": "id_cuenta",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "ID único de la cuenta"
+  },
+  {
+    "name": "nombre_banco",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Nombre de la entidad bancaria"
+  },
+  {
+    "name": "nombre_cuenta",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Nombre de fantasía o personalizado de la cuenta"
+  },
+  {
+    "name": "tipo_cuenta",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "corriente, vista, ahorro"
+  },
+  {
+    "name": "numero_cuenta",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Número de cuenta bancaria"
+  },
+  {
+    "name": "moneda",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "CLP, USD, etc."
+  },
+  {
+    "name": "saldo_inicial",
+    "type": "NUMERIC",
+    "mode": "REQUIRED",
+    "description": "Saldo inicial de apertura"
+  },
+  {
+    "name": "color_hex",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Código de color hexadecimal"
+  },
+  {
+    "name": "icono",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Icono de representación"
+  },
+  {
+    "name": "es_favorita",
+    "type": "BOOL",
+    "mode": "REQUIRED",
+    "description": "Indicador de cuenta favorita"
+  },
+  {
+    "name": "productos_asociados",
+    "type": "STRING",
+    "mode": "REPEATED",
+    "description": "Líneas de sobregiro, chequeras, etc."
+  },
+  {
+    "name": "cupo_sobregiro",
+    "type": "NUMERIC",
+    "mode": "NULLABLE",
+    "description": "Cupo asignado a línea de crédito asociada"
+  },
+  {
+    "name": "esta_activa",
+    "type": "BOOL",
+    "mode": "REQUIRED",
+    "description": "Vigencia lógica de la cuenta"
+  },
+  {
+    "name": "fecha_creacion",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Fecha y hora de creación"
+  },
+  {
+    "name": "fecha_actualizacion",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE",
+    "description": "Fecha y hora de actualización"
+  }
+]

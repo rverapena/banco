@@ -1,0 +1,6 @@
+{
+  "name": "RVPBGT - Control Financiero Bancario y Tarjetas",
+  "description": "RVPBGT: Control integral y gestión responsiva de ingresos, egresos de cuentas bancarias y tarjetas de crédito con reportes por fecha contable y fecha de registro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
